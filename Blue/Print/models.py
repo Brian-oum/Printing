@@ -3,9 +3,8 @@ from urllib.parse import quote
 from django.db import models
 from django.utils.text import slugify
 
-# Blue Print Agencies WhatsApp number, digits only (no "+", spaces, or dashes).
-# Matches the "+254 700 123 456" shown in the site topbar.
-WHATSAPP_NUMBER = "254180213430"
+# WhatsApp number in international format, digits only (no "+", spaces, or dashes).
+WHATSAPP_NUMBER = "254715882207"
 
 
 class Product(models.Model):

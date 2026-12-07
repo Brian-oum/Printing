@@ -180,8 +180,7 @@ a.topbar-item:hover {
   right: 0;
   bottom: 0;
   height: 3px;
-  /* maroon -> crimson -> gold sweep echoes the logo's red-to-yellow M */
-  background: linear-gradient(90deg, var(--brand-maroon), var(--accent-color) 45%, var(--accent-orange));
+  background: var(--brand-maroon);
 }
 
 .site-header.scrolled {
@@ -1305,22 +1304,29 @@ a.topbar-item:hover {
   flex-direction: column;
   justify-content: center;
   padding: 20px 0 20px 40px;
+  transform: translateY(24px);
 }
 
 .featured-cta-title {
   font-size: 1.6rem;
   font-weight: 800;
-  color: var(--text-dark);
+  color: #ffffff;
   line-height: 1.3;
   margin-bottom: 16px;
 }
 
 .featured-cta-text {
-  color: var(--text-muted);
+  color: #e2e2e2;
   font-size: 0.95rem;
   line-height: 1.7;
   max-width: 420px;
   margin-bottom: 28px;
+}
+
+.featured-cta .btn-cyan-square,
+.featured-cta .btn-cyan-square:hover {
+  background-color: #ffffff;
+  color: #000000;
 }
 
 /* Second project image is staggered downward for a more dynamic grid */
@@ -1349,13 +1355,13 @@ a.topbar-item:hover {
 .project-title {
   font-size: 1.1rem;
   font-weight: 800;
-  color: var(--text-dark);
+  color: #ffffff;
   margin-bottom: 6px;
 }
 
 .project-category {
   font-size: 0.8rem;
-  color: var(--text-muted);
+  color: #e2e2e2;
   margin-bottom: 0;
 }
 
@@ -1378,6 +1384,7 @@ a.topbar-item:hover {
     padding: 8px 0 0 0;
     text-align: center;
     align-items: center;
+    transform: none;
   }
   .featured-cta-text {
     max-width: none;
